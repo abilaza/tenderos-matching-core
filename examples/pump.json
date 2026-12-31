@@ -1,0 +1,16 @@
+{
+  "requirements": [
+    {"id":"r1","key":"flow","kind":"number","op":"min","value":12,"unit":"m³/h"},
+    {"id":"r2","key":"pressure","kind":"number","op":"min","value":4,"unit":"bar"},
+    {"id":"r3","key":"housing","kind":"text","op":"oneOf","values":["stainless steel","сталь нержавеющая"]},
+    {"id":"r4","key":"dry_run_protection","kind":"boolean","op":"eq","value":true},
+    {"id":"r5","key":"power","kind":"number","op":"max","value":4,"unit":"kW","required":false}
+  ],
+  "facts": [
+    {"id":"f1","key":"flow","value":220,"unit":"L/min","evidence":[{"source":"Example datasheet (fictional)","locator":"p. 2, flow","status":"verified","excerpt":"220 L/min"}]},
+    {"id":"f2","key":"pressure","value":450,"unit":"kPa","evidence":[{"source":"Example datasheet (fictional)","locator":"p. 2, pressure","status":"verified","excerpt":"450 kPa"}]},
+    {"id":"f3","key":"housing","value":"Stainless Steel","evidence":[{"source":"Example datasheet (fictional)","locator":"p. 3, materials","status":"verified"}]},
+    {"id":"f4","key":"dry_run_protection","value":true,"evidence":[{"source":"Example reseller claim (fictional)","locator":"features","status":"unverified"}]},
+    {"id":"f5","key":"power","value":4200,"unit":"W","evidence":[{"source":"Example datasheet (fictional)","locator":"p. 2, motor","status":"verified"}]}
+  ]
+}

@@ -1,0 +1,2 @@
+# Contributing
+Open an issue with a minimal synthetic reproduction, expected result, actual result and rationale. For changes, run `npm test` and add regression coverage. Preserve deterministic decisions; don't promote unverified data to a match. Do not include tender portal credentials, supplier details, real bids, or private business documents in reports, examples or tests. Contributions to this repository are accepted under its MIT license.

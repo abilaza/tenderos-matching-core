@@ -1,0 +1,16 @@
+{
+  "name": "tenderos-matching-core",
+  "version": "0.1.0",
+  "description": "Deterministic, evidence-aware technical specification matching for procurement",
+  "type": "module",
+  "license": "MIT",
+  "author": "Azamat Abilkarim",
+  "engines": { "node": ">=20" },
+  "exports": { ".": { "types": "./src/index.d.ts", "import": "./src/index.js" } },
+  "types": "./src/index.d.ts",
+  "bin": { "tenderos-match": "./bin/match.js" },
+  "files": ["src", "bin", "examples", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test", "demo": "node bin/match.js examples/pump.json" },
+  "keywords": ["procurement", "specification", "matching", "evidence", "unit-conversion"],
+  "repository": { "type": "git", "url": "git+https://github.com/abilaza/tenderos-matching-core.git" }
+}
